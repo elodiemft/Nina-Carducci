@@ -66,9 +66,53 @@
     <meta charset="UTF-8" />
     <script defer src="./assets/scripts.min.js"></script>
   </head>
-  <body>
+  <body itemscope itemtype="https://schema.org/LocalBusiness">
+    <meta
+      itemprop="description"
+      content="Photographe professionnelle à Bordeaux, spécialisée dans les mariages, les portraits, les concerts et la photographie d'entreprise."
+    />
+
+    <link itemprop="url" href="https://elodiemft.github.io/Nina-Carducci/" />
+
+    <meta itemprop="telephone" content="+33556677889" />
+    <meta itemprop="priceRange" content="50 € - 400 €" />
+
+    <div
+      itemprop="address"
+      itemscope
+      itemtype="https://schema.org/PostalAddress"
+    >
+      <meta itemprop="streetAddress" content="68 avenue Alsace-Lorraine" />
+      <meta itemprop="addressLocality" content="Bordeaux" />
+      <meta itemprop="addressRegion" content="Nouvelle-Aquitaine" />
+      <meta itemprop="postalCode" content="33200" />
+      <meta itemprop="addressCountry" content="FR" />
+    </div>
+
+    <div
+      itemprop="contactPoint"
+      itemscope
+      itemtype="https://schema.org/ContactPoint"
+    >
+      <meta itemprop="contactType" content="Service client" />
+      <meta itemprop="telephone" content="+33556677889" />
+
+      <div
+        itemprop="hoursAvailable"
+        itemscope
+        itemtype="https://schema.org/OpeningHoursSpecification"
+      >
+        <link itemprop="dayOfWeek" href="https://schema.org/Monday" />
+        <link itemprop="dayOfWeek" href="https://schema.org/Tuesday" />
+        <link itemprop="dayOfWeek" href="https://schema.org/Wednesday" />
+        <link itemprop="dayOfWeek" href="https://schema.org/Thursday" />
+        <link itemprop="dayOfWeek" href="https://schema.org/Friday" />
+        <meta itemprop="opens" content="10:00" />
+        <meta itemprop="closes" content="19:00" />
+      </div>
+    </div>
     <div class="top-header">
-      <h3 class="name">Nina Carducci</h3>
+      <h3 class="name" itemprop="name">Nina Carducci</h3>
       <div class="nav">
         <ul>
           <li><a href="#about">À propos</a></li>
@@ -78,6 +122,7 @@
           <li>
             <a
               class="social-link"
+              itemprop="sameAs"
               href="https://www.instagram.com/ninacarducci.photo/?hl=fr"
               target="_blank"
               ><img src="assets/images/instagram.png" alt=""
@@ -172,6 +217,7 @@
     <div id="about">
       <div class="picture left">
         <img
+          itemprop="image"
           src="./assets/images/nina-800.webp"
           srcset="
             ./assets/images/nina-800.webp 800w,
