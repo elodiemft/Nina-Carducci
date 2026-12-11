@@ -72,6 +72,18 @@ body {
 
 .social-link img {
   width: 20px;
+  height: auto;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2560 / 1184;
+}
+
+.picture img {
+  width: 100%;
+  height: auto;
 }
 
 #about {
